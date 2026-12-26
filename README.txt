@@ -1,5 +1,5 @@
-WEBSITE GADO-GADO MBA NAYAH — VERSI HTML/CSS/JAVASCRIPT
-======================================================
+WEBSITE GADO-GADO MBA NAYAH
+===========================
 
 Ini adalah website statis biasa, BUKAN tema WordPress.
 Tidak membutuhkan XAMPP, Laragon, database, PHP, atau instalasi WordPress.
